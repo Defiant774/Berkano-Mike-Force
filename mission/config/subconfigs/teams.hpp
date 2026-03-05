@@ -1,9 +1,9 @@
 // limits and vanilla/custom trait values
 class MikeForce
 {
-    name = "Mike Force [Infantry]";
+    name = "Main Kill Teams [Infantry]";
     icon = "\vn\ui_f_vietnam\ui\taskroster\img\logos\Logo_MikeForce_HL.paa";
-    shortname = "Mike Force";
+    shortname = "Main Kill Teams";
     unit = "vn_b_men_army_01";
 
     class rolelimits 
@@ -34,9 +34,9 @@ class MikeForce
 };
 class SpikeTeam
 {
-    name = "Spike Team [Special Forces]";
+    name = "Watch Command [Special Forces]";
     icon = "\vn\ui_f_vietnam\ui\taskroster\img\logos\Logo_SpikeTeam_HL.paa";
-    shortname = "Spike Team";
+    shortname = "Watch Command";
     unit = "vn_b_men_army_01";
 
     class rolelimits 
@@ -68,9 +68,9 @@ class SpikeTeam
 };
 class ACAV
 {
-    name = "Armored Cavalry [Ground Support]";
+    name = "Tech Marines Ground Detachment [Ground Support]";
     icon = "\vn\ui_f_vietnam\ui\taskroster\img\logos\Logo_ACAV_HL.paa";
-    shortname = "ACAV";
+    shortname = "Tech Marines (Ground)";
     unit = "vn_b_men_army_01";
 
     class rolelimits 
@@ -101,9 +101,9 @@ class ACAV
 };
 class GreenHornets
 {
-    name = "Green Hornets [Air Support]";
+    name = "Tech Marines Air Detachment [Air Support]";
     icon = "\vn\ui_f_vietnam\ui\taskroster\img\logos\Logo_Hornets_HL.paa";
-    shortname = "Green Hornets";
+    shortname = "Tech Marines (Air)";
     unit = "vn_b_men_army_01";
     
     class rolelimits 
